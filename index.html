@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ShopHub — Tienda en línea con productos increíbles a precios exclusivos. Envío gratis en pedidos mayores a $50." />
+    <meta name="theme-color" content="#2563eb" />
+    <meta name="robots" content="index, follow" />
+    <link rel="preconnect" href="https://db.ldvxvhegcdxvqhsoiodd.supabase.co" />
+    <title>ShopHub — Tienda en Línea</title>
+  </head>
+  <body>
+    <div id="root">
+      <!-- Inline loading shell — painted immediately before JS loads -->
+      <div id="app-shell" style="min-height:100vh;display:flex;flex-direction:column;font-family:system-ui,-apple-system,sans-serif">
+        <!-- Navbar skeleton -->
+        <header style="position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid rgba(0,0,0,.1);height:64px;display:flex;align-items:center;padding:0 1rem;max-width:100%">
+          <span style="font-size:1.25rem;font-weight:600;color:#030213">ShopHub</span>
+          <div style="flex:1"></div>
+          <div style="width:32px;height:32px;border-radius:50%;background:#f3f3f5"></div>
+        </header>
+        <!-- Hero skeleton -->
+        <div style="background:linear-gradient(to right,#030213,#030213cc);padding:5rem 1rem;text-align:center">
+          <div style="max-width:48rem;margin:0 auto">
+            <div style="height:3rem;background:rgba(255,255,255,.15);border-radius:.5rem;margin-bottom:1.5rem;width:80%;margin-left:auto;margin-right:auto"></div>
+            <div style="height:1.5rem;background:rgba(255,255,255,.1);border-radius:.375rem;margin-bottom:2rem;width:60%;margin-left:auto;margin-right:auto"></div>
+            <div style="display:flex;gap:1rem;justify-content:center">
+              <div style="height:2.75rem;width:10rem;background:#2563eb;border-radius:.5rem"></div>
+              <div style="height:2.75rem;width:8rem;background:rgba(255,255,255,.1);border-radius:.5rem;border:1px solid rgba(255,255,255,.3)"></div>
+            </div>
+          </div>
+        </div>
+        <!-- Content skeleton -->
+        <div style="max-width:80rem;margin:0 auto;padding:2rem 1rem;width:100%">
+          <div style="height:1.75rem;background:#f3f3f5;border-radius:.375rem;width:14rem;margin-bottom:2rem"></div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1.5rem">
+            <div style="aspect-ratio:4/3;background:#f3f3f5;border-radius:.75rem"></div>
+            <div style="aspect-ratio:4/3;background:#f3f3f5;border-radius:.75rem"></div>
+            <div style="aspect-ratio:4/3;background:#f3f3f5;border-radius:.75rem"></div>
+            <div style="aspect-ratio:4/3;background:#f3f3f5;border-radius:.75rem"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/app/main.tsx"></script>
+  </body>
+</html>
