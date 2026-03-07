@@ -33,9 +33,9 @@ export default function HomePage() {
   }, []);
 
   return (
-    <div>
+    <div className="overflow-x-hidden">
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-primary to-primary/80 text-primary-foreground py-20">
+      <section className="bg-gradient-to-r from-primary to-primary/80 text-primary-foreground py-12 md:py-20">
         <div className="max-w-7xl mx-auto px-4 text-center">
           <h1 className="text-4xl md:text-6xl font-bold mb-6">
             Descubre Productos Increíbles
@@ -44,7 +44,7 @@ export default function HomePage() {
             Compra las últimas tendencias con precios exclusivos. Envío gratis en pedidos
             mayores a $50.
           </p>
-          <div className="flex gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Button
               asChild
               size="lg"
@@ -159,7 +159,7 @@ export default function HomePage() {
             Recibe las últimas ofertas y novedades directamente en tu correo
           </p>
           <form
-            className="flex gap-3 max-w-md mx-auto"
+            className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto"
             onSubmit={(e) => e.preventDefault()}
           >
             <input
