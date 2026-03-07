@@ -55,7 +55,7 @@ export default function HomePage() {
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="bg-white/10 border-white/30">
+            <Button asChild size="lg" variant="outline" className="bg-white/10 border-white/30 text-white hover:bg-white/20 hover:text-white">
               <Link to="/products">Ver Catálogo</Link>
             </Button>
           </div>
@@ -124,7 +124,7 @@ export default function HomePage() {
         <div className="bg-gradient-to-r from-cta to-cta/80 rounded-2xl p-8 md:p-12 text-cta-foreground text-center">
           <h2 className="text-3xl font-bold mb-4">Ofertas de Temporada</h2>
           <p className="text-lg mb-6 opacity-90">Hasta 50% de descuento en productos seleccionados</p>
-          <Button asChild size="lg" variant="outline" className="bg-white/20 border-white/30">
+          <Button asChild size="lg" variant="outline" className="bg-white/20 border-white/30 text-white hover:bg-white/30 hover:text-white">
             <Link to="/products">Ver Ofertas</Link>
           </Button>
         </div>
