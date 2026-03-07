@@ -34,7 +34,7 @@ export function Footer() {
           {/* Brand */}
           <div id="footer-brand">
             <Link to="/" id="footer-logo">
-              🛒 Mi Tienda
+              🛒 ShopHub S.A
             </Link>
             <p id="footer-desc">
               Tu destino de compras favorito. Calidad, precio y envío rápido en miles de productos.
@@ -58,7 +58,7 @@ export function Footer() {
 
           {/* Tienda */}
           <div>
-            <h4 id="footer-heading">Tienda</h4>
+            <h3 id="footer-heading">Tienda</h3>
             <ul id="footer-list">
               {navigation.tienda.map(({ label, href }) => (
                 <li key={label}>
@@ -70,7 +70,7 @@ export function Footer() {
 
           {/* Mi Cuenta */}
           <div>
-            <h4 id="footer-heading">Mi Cuenta</h4>
+            <h3 id="footer-heading">Mi Cuenta</h3>
             <ul id="footer-list">
               {navigation.cuenta.map(({ label, href }) => (
                 <li key={label}>
@@ -82,7 +82,7 @@ export function Footer() {
 
           {/* Ayuda */}
           <div>
-            <h4 id="footer-heading">Ayuda</h4>
+            <h3 id="footer-heading">Ayuda</h3>
             <ul id="footer-list">
               {navigation.ayuda.map(({ label, href }) => (
                 <li key={label}>
@@ -97,7 +97,7 @@ export function Footer() {
         {/* Bottom bar */}
         <div id="footer-bottom">
           <p id="footer-copy">
-            © {year} Mi Tienda. Todos los derechos reservados.
+            © {year} ShopHub S.A. Todos los derechos reservados.
           </p>
           <div id="footer-legal">
             <a href="#" id="footer-legal-link">Privacidad</a>
